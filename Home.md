@@ -30,35 +30,36 @@ ATB is PowerGenome’s primary source of information on cost and heat rates of n
 
 
 ### EIA-860
-Technology names for existing generators are found in EIA-860. The full list of technologies includes:
-* Solar Photovoltaic
-* Batteries
-* Natural Gas Internal Combustion Engine
-* Onshore Wind Turbine
-* Natural Gas Fired Combustion Turbine
-* Petroleum Liquids
-* Other Natural Gas
-* Other Waste Biomass
-* Conventional Hydroelectric
-* Other Gases
-* Offshore Wind Turbine
-* Landfill Gas
-* Wood/Wood Waste Biomass
-* Natural Gas Fired Combined Cycle
-* Natural Gas Steam Turbine
-* Geothermal
-* All Other
-* Conventional Steam Coal
-* Flywheels
-* Nuclear
-* Natural Gas with Compressed Air Storage
-* Solar Thermal without Energy Storage
-* Petroleum Coke
-* Municipal Solid Waste
-* Hydroelectric Pumped Storage
-* Solar Thermal with Energy Storage
-* Coal Integrated Gasification Combined Cycle
-* Hydrokinetic
+Technology names for existing generators are found in EIA-860. The full list of technologies, and their installed nameplate capacity in 2020, includes:
+| Technology                                  | Capacity (GW) |
+| ------------------------------------------- | ------------- |
+| Natural Gas Fired Combined Cycle            | 310.3         |
+| Conventional Steam Coal                     | 227.4         |
+| Natural Gas Fired Combustion Turbine        | 149.0         |
+| Onshore Wind Turbine                        | 126.7         |
+| Nuclear                                     | 99.9          |
+| Natural Gas Steam Turbine                   | 78.6          |
+| Conventional Hydroelectric                  | 75.4          |
+| Solar Photovoltaic                          | 53.4          |
+| Petroleum Liquids                           | 26.2          |
+| Hydroelectric Pumped Storage                | 21.1          |
+| Wood/Wood Waste Biomass                     | 8.7           |
+| Natural Gas Internal Combustion Engine      | 5.1           |
+| Geothermal                                  | 3.7           |
+| Batteries                                   | 2.9           |
+| Municipal Solid Waste                       | 2.6           |
+| Other Gases                                 | 2.4           |
+| Landfill Gas                                | 1.9           |
+| Petroleum Coke                              | 1.6           |
+| All Other                                   | 1.6           |
+| Solar Thermal without Energy Storage        | 1.2           |
+| Coal Integrated Gasification Combined Cycle | 1.0           |
+| Other Waste Biomass                         | 0.7           |
+| Solar Thermal with Energy Storage           | 0.4           |
+| Other Natural Gas                           | 0.2           |
+| Natural Gas with Compressed Air Storage     | 0.1           |
+| Offshore Wind Turbine                       | 0             |
+| Flywheels                                   | 0             |
 
 ### EIA AEO
 PowerGenome uses regional cost correction factors from EIA’s AEO to change capex values for technologies in different regions of the country. All resources from ATB and any custom resources should be matched against one of these AEO technologies:
