@@ -101,7 +101,7 @@ The names used for each region in EIA’s Open Data API do not match those shown
 [[https://github.com/PowerGenome/PowerGenome/blob/master/docs/_static/historical_emm_regions.png|alt=historical_emm_regions]]
 
 ### US Census Divisions 
-The [Census divisions](https://www2.census.gov/geo/pdfs/maps-data/maps/reference/us_regdiv.pdf) used in AEO (and PowerGenome settings) are below the Census region level. Users must map their model regions against the Census divisions, which is why a complete mapping is not included in example settings files.
+The [Census divisions](https://www2.census.gov/geo/pdfs/maps-data/maps/reference/us_regdiv.pdf) used for fuel prices in AEO (and the PowerGenome setting `aeo_fuel_region_map`) are below the Census region level. Users must map their model regions against the Census divisions, which is why a complete mapping is not included in example settings files.
 
 [[https://github.com/PowerGenome/PowerGenome/blob/master/docs/_static/census_divisions.png|alt=census_divisions]]
 
