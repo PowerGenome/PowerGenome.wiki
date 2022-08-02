@@ -7,6 +7,7 @@ PowerGenome is currently designed to produce input files for the open-source [Ge
 - [Geospatial Mappings](https://github.com/PowerGenome/PowerGenome/wiki/Geospatial-Mappings)
 
 ## Designing a system
+- [Settings Files](https://github.com/PowerGenome/PowerGenome/wiki/Settings-files)
 - [Creating Model Regions](https://github.com/PowerGenome/PowerGenome/wiki/Creating-Model-Regions)
 - [New-build Generators](https://github.com/PowerGenome/PowerGenome/wiki/New-build-generators)
 - [Specifying Renewable Resource Groups](https://github.com/PowerGenome/PowerGenome/wiki/Renewable-Resource-Groups)
