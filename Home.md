@@ -9,6 +9,7 @@ PowerGenome is currently designed to produce input files for the open-source [Ge
 ## Designing a system
 - [Settings Files](https://github.com/PowerGenome/PowerGenome/wiki/Settings-files)
 - [Creating Model Regions](https://github.com/PowerGenome/PowerGenome/wiki/Creating-Model-Regions)
+- [User Defined Regions](https://github.com/PowerGenome/PowerGenome/wiki/User-Defined-Regions)
 - [New-build Generators](https://github.com/PowerGenome/PowerGenome/wiki/New-build-generators)
 - [Specifying Renewable Resource Groups](https://github.com/PowerGenome/PowerGenome/wiki/Renewable-Resource-Groups)
 - [Adding Custom Fuels](https://github.com/PowerGenome/PowerGenome/wiki/Adding-custom-fuels)
