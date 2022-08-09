@@ -179,6 +179,8 @@ regional_load_source:
     FERC: [region_c, region_d]
 ```
 
+> **NOTE:** All regions must be assigned to a load source in `regional_load_source` unless you are using the default `EFS` data. This applies to other database tables or a "USER" supplied CSV file.
+
 The optional parameter `load_source_table` defines the SQL table from which to grab data.
 
 ```yaml
