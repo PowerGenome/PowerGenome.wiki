@@ -67,9 +67,11 @@ GenX uses a parameter for the ratio of energy to power at hydro resources. The p
 
 The storage duration for hydroelectric pumped storage is entered in the more generic `energy_storage_duration` paramter, which can be used for any existing technology.
 
-#### Proposed generators and other updated information
+#### Proposed generators, battery energy capacity (MWh), and other updated information
 
-PowerGenome uses annual EIA data for information on existing generators, which can be out of date in some cases. EIA 860m (monthly) data can be used to identify recently announced retirements and newly proposed generators. The version of 860m is specified using `eia_860m_fn`. Only proposed plants with status codes listed under `proposed_status_included` with be added to existing generators. The heat rate and minimum load for proposed technologies can be listed under `proposed_gen_heat_rates` and `proposed_min_load`.
+PowerGenome uses annual EIA data in the PUDL database for information on existing generators, which can be out of date in some cases (e.g. fossil fuel retirements or wind/solar/battery additions). Additionally, the PUDL database does not have energy capacity data for existing batteries. EIA 860m (monthly) data can be used to identify recently announced retirements, newly proposed generators, and battery energy storage capacity. The version of 860m is specified using `eia_860m_fn`. If `eia_860m_fn` is set to None ("~") or not included, the newest version of 860m will be used. Only proposed plants with status codes listed under `proposed_status_included` with be added to existing generators. The heat rate and minimum load for proposed technologies can be listed under `proposed_gen_heat_rates` and `proposed_min_load`.
+
+> **NOTE:** EIA 860m does not have battery energy capacity (MWh) data for units installed in the current year. The average storage duration used to populate missing data can be set using the parameter `energy_storage_duration`.
 
 If a user knows of unit retirements that are not listed in EIA 860 or 860m they can be listed under `additional_retirements`.
 
