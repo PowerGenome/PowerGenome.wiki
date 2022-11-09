@@ -22,6 +22,12 @@ user_fuel_usd_year:
 ### Fuel emission factors
 Emission factors for custom fuels should be added to the settings parameter `fuel_emission_factors`. Any fuels not included will be assigned an emission factor of 0.
 
+```yaml
+fuel_emission_factors:
+  biomass: 0
+  hydrogen: 0
+```
+
 ### Assigning custom fuels to technologies
 Fuels are assigned to technologies in the settings parameter `tech_fuel_map`. The assignment can either be direct by including a technology name as the key, or technologies can be mapped through `eia_atb_tech_map`.
 
