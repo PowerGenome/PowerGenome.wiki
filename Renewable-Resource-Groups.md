@@ -17,7 +17,7 @@ Offshore wind resource groups also require the keys:
 With only these keys, all sites will be included without any clustering. Sites can be filtered and aggregated with the following keys:
 
 - `filter`, with a list of dictionaries with keys `feature` and either `max` or `min`
-- `bin`, with a list of dictionaries with keys `feature`, `q` (quantiles), `bins`, and `weights` (can be used with `q`)
+- `bin`, with a list of dictionaries with keys `feature`, `q` (quantiles), `bins`, and `weights`. Either specify `bins` (an integer or a list of bin edges) or `q` (an integer or a list of floats). `weights` is optional and can only be used with an integer value of `q`
 - `group` with a list of categorical features to group by
 - `cluster`, with a list of dictionaries with keys `feature`, `n_clusters`, and `method` (the only accepted value here is "agg")
 
