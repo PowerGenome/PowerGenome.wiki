@@ -36,6 +36,10 @@ renewables_clusters:
       - feature: lcoe
         weights: mw
         q: 3
+      - feature: dummy_feature
+        q: [0, .25, .75, 1]
+      - feature: dummy_lcoe_feature
+        bins: [0, 30, 40, 100]
     group:
       - county
     cluster:
