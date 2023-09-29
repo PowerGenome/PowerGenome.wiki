@@ -183,10 +183,10 @@ regional_load_source:
 
 > **NOTE:** All regions must be assigned to a load source in `regional_load_source` unless you are using the default `EFS` data. This applies to other database tables or a "USER" supplied CSV file.
 
-The optional parameter `load_source_table` defines the SQL table from which to grab data.
+The optional parameter `load_source_table_name` defines the SQL table from which to grab data.
 
 ```yaml
-load_source_table:
+load_source_table_name:
     FERC: load_curves_ferc
 ```
 
