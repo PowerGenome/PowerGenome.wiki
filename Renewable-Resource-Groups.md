@@ -29,6 +29,7 @@ renewables_clusters:
     technology: offshorewind
     turbine_type: fixed
     pref_site: 1
+    min_capacity: 10000
     filter:
       - feature: lcoe
         max: 125
