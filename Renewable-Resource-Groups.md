@@ -48,4 +48,30 @@ renewables_clusters:
         n_clusters: 2
         method: agg
 ```
+
+## Modifying costs based on `group` membership
+
+If a renewable cluster is defined with the `group` attribute, it can use the `group_modifiers` attribute to modify the resource costs of sites within each group. For example, if the resource group metadata CSV file has a column `anyQual` with values of 1 for sites that qualify for additional tax credits because they are located in an "energy community", the costs of qualifying and non-qualifying sites can be different.
+
+Modifiers can be a 2-part list of [<operator>, <value>] (allowed operators are add, mul, truediv, and sub), or a single numeric value.
+
+```yaml
+renewables_clusters:
+  - region: all
+    technology: landbasedwind
+    group:
+      - anyQual
+    group_modifiers:
+      - group: anyQual
+        group_value: 1
+        Var_OM_Cost_per_MWh: -10.18
+      - group: anyQual
+        group_value: 0
+        Var_OM_Cost_per_MWh: ["sub", -9.25] # Same as setting the value because variable O&M of wind is 0
+    bin:
+      - feature: lcoe
+        q: 2
+        weights: "mw"
+```
+
 **IMPORTANT OFFSHORE WIND NOTE**: If you include offshore wind clusters, make sure that the correct [NREL ATB technology detail](https://github.com/PowerGenome/PowerGenome/wiki/New-build-generators#atb-technologies) is included in your `atb_new_gen` parameter. If you want fixed-bottom offshore wind in New Jersey but only ask PowerGenome to include `[OffShoreWind, Class12, Moderate, 1]` you won't get any offshore wind resources in that region. The suggested tech details are Class 3 for fixed turbines and Class 12 for floating.
