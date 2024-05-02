@@ -17,9 +17,9 @@ Additional parameters that are important when defining a model include the dolla
 Some inputs for PowerGenome are supplied in extra CSV files, stored in the `extra_inputs` folder (at the same directory level as the settings).
 
 ### Scenarios
-PowerGenome is set up to provide inputs for multiple scenarios/cases. `case_id_description_fn` supplies a short ID and full name for each case. `scenario_descriptions_fn` defines the scenarios that are used to vary parameter values.
+PowerGenome is set up to provide inputs for multiple scenarios/cases. `scenario_descriptions_fn` defines the scenarios that are used to vary parameter values in each model year.
 
-> **NOTE:** The scenario description file has a "year" column that corresponds to values in the `model_year` parameter, and a "case_id" column that should match the values in the case ID description file.`
+> **NOTE:** The scenario description file has a "year" column that corresponds to values in the `model_year` parameter, and a "case_id" column that will be used to name output folders.`
 
 ### User supplied time series
 Users can supply time series data for distributed generation profiles(`distributed_gen_profiles_fn`), flexible demand resources (`demand_response_fn`), and load (`regional_load_fn`) for each region. PowerGenome can supply all inputs except for distributed generation profiles.
@@ -39,7 +39,7 @@ PowerGenome doesn't supply all inputs for generator operations. Parameters such 
 - `genx_settings_folder`: The location of settings files for GenX.
 - `reserves_fn`: A file with regulation and reserve requirements already formatted for GenX.
 
-> **NOTE:** The emission policies file depends on the `model_year` parameter, the case IDs in `case_id_description_fn`, and the `model_region` parameter.
+> **NOTE:** The emission policies file depends on the `model_year` parameter, the case IDs in `scenario_definitions_fn`, and the `model_region` parameter. The `case_id` column can be set to "all" if policies apply to all cases.
 
 ## Resources
 
