@@ -237,7 +237,7 @@ PowerGenome can reduce the full timeseries of generation and demand profiles to 
 
 ## Scenario management
 
-The parameter `settings_management` is a nested dictionary that controls alternate values for all other settings parameters. The first level should be integer values corresponding to model planning years. Below the model planning years are the column labels from the `scenario_definitions_fn` file. The next level can contain different values from each row in the column. Below this are actual settings parameters, which may have multiple nested levels of their own.
+The parameter `settings_management` is a nested dictionary that controls alternate values for all other settings parameters. The first level is integer values corresponding to model planning years **and/or** the string "all_years". It is possible to define some scenario attributes that apply to all years and others that vary by year. Below the model planning years are the column labels from the `scenario_definitions_fn` file. The next level can contain different values from each row in the column. Below this are actual settings parameters, which may have multiple nested levels of their own.
 
 > **NOTE:** If a settings parameter is a list or a dictionary with multiple keys you must include all elements of the parameter in `settings_management`, even ones that do not change. The "value" part of the key:value pair will entirely replace your original parameter value.
 
