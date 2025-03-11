@@ -4,6 +4,26 @@ PowerGenome uses technology names from 3 different data sources: NREL’s Annual
 ## NREL ATB
 ATB is PowerGenome’s primary source of information on cost and heat rates of new-build resources. Generation technologies in ATB have a naming convention built on \<technology> and <tech_detail> categories. Each <tech_detail> has some feature that leads to a different LCOE within the <technology> class. In some cases the <tech_detail> refers to completely different technologies (e.g. natural gas combined cycle vs combustion turbine). In other cases the difference is only due to annual capacity factor. PowerGenome uses ATB data for capex, O&M, and heat rates, so different capacity factors (`HighCF` vs `AvgCF` for thermal resources or `Class1`/`Seattle` vs `Class5`/`LosAngeles` for solar PV) don't make any difference.
 
+### ATB2024
+The table below gives names for technology families in [AEO 2024](https://atb.nrel.gov/electricity/2024/technologies). These technologies have cost scenario options of `Conservative`, `Moderate`, and `Advanced`. The capex values included are overnight capital costs and do not include any grid connection costs.
+
+| Technology | Tech Details | Notes |
+|:----------:|-------------|--------|
+| Biopower | Dedicated | |
+| CSP | Class8, Class3, Class2 | The capex and FOM of CSP are included, but users are responsible for developing their own generation profiles |
+| Coal | • New<br>• IGCC<br>• IGCC-90%-CCS<br>• 95%-CCS<br>• 99%-CCS | Coal techs include supercritical PC without capture, capture at 95%, and capture at 99%, or IGCC without capture and capture at 90%. CCS options do not include pipeline and storage costs.  |
+| CommPV | Class1 through Class10 | The capex and FOM of commercial PV are included, but users are responsible for developing their own generation profiles |
+| Geothermal | NFEGSFlash, NFEGSBinary, HydroFlash, HydroBinary, DeepEGSFlash, DeepEGSBinary | Users are responsible for providing their own resource potential and temperature data |
+| Hydropower | NSD4, NSD3, NSD2, NSD1, NPD8, NPD7, NPD6, NPD5, NPD4, NPD3, NPD2, NPD1 | See the ATB documentation for descriptions of different hydropower resources |
+| LandbasedWind | Class1 through Class10 | CAPEX is the same for Classes 1-7 and increases for Classes 8-10. Class 4 is representative of the majority of US projects. Class 1 is the highest quality resource |
+| NaturalGas | • Combustion Turbine (F-Frame)<br>• 2-on-1 Combined Cycle (F-Frame)<br>• 2-on-1 Combined Cycle (H-Frame)<br>• 1-on-1 Combined Cycle (H-Frame)<br>• 2-on-1 Combined Cycle (F-Frame) 97% CCS<br>• 2-on-1 Combined Cycle (F-Frame) 95% CCS<br>• 2-on-1 Combined Cycle (H-Frame) 97% CCS<br>• 2-on-1 Combined Cycle (H-Frame) 95% CCS<br>• 1-on-1 Combined Cycle (H-Frame) 95% CCS<br>• 1-on-1 Combined Cycle (H-Frame) 97% CCS<br>• Fuel Cell<br>• Fuel Cell 98% CCS<br> | Natural Gas techs include combustion turbine, combined cycle without capture, combined cycle with capture, and fuel cell with/without capture. CCS options do not include pipeline or storage costs |
+| OffShoreWind | Class1-7 (fixed bottom)<br>Class8-14 (floating) | Each class has different CAPEX. **Class 3** best represents fixed-bottom resources, **Class 12** represents California Wind Energy Areas |
+| ResPV | Class1 through Class10 | Each Class has a different capacity factor but CAPEX is the same across all classes |
+| UtilityPV | Class1 through Class10 | Each Class has a different capacity factor but CAPEX is the same across all classes |
+| Utility-Scale Battery Storage | Lithium Ion | Utility scale systems with separate MW and MWh costs. PowerGenome data includes only utility-scale costs. FOM is 2.5% of capex |
+| Pumped Storage Hydropower | NatlClass 1 through NatlClass 15 | See the ATB2024 documentation for resource categorization |
+
+
 ### ATB2022
 The table below gives names for technology families in [AEO 2022](https://atb.nrel.gov/electricity/2022/technologies). These technologies have cost scenario options of `Conservative`, `Moderate`, and `Advanced`.
 
