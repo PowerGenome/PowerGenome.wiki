@@ -20,6 +20,7 @@ The table below gives names for technology families in [AEO 2024](https://atb.nr
 | OffShoreWind | Class1-7 (fixed bottom)<br>Class8-14 (floating) | Each class has different CAPEX. **Class 3** best represents fixed-bottom resources, **Class 12** represents California Wind Energy Areas |
 | ResPV | Class1 through Class10 | Each Class has a different capacity factor but CAPEX is the same across all classes |
 | UtilityPV | Class1 through Class10 | Each Class has a different capacity factor but CAPEX is the same across all classes |
+| Nuclear | • Nuclear - Small<br>• Nuclear - Large<br> | According to NREL, cost estimates are grouped  between two types of technologies: large reactors (1,000 MW) and SMRs (300 MW). |
 | Utility-Scale Battery Storage | Lithium Ion | Utility scale systems with separate MW and MWh costs. PowerGenome data includes only utility-scale costs. FOM is 2.5% of capex |
 | Pumped Storage Hydropower | NatlClass 1 through NatlClass 15 | See the ATB2024 documentation for resource categorization |
 
