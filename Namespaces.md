@@ -5,7 +5,7 @@ PowerGenome uses technology names from 3 different data sources: NREL’s Annual
 ATB is PowerGenome’s primary source of information on cost and heat rates of new-build resources. Generation technologies in ATB have a naming convention built on \<technology> and <tech_detail> categories. Each <tech_detail> has some feature that leads to a different LCOE within the <technology> class. In some cases the <tech_detail> refers to completely different technologies (e.g. natural gas combined cycle vs combustion turbine). In other cases the difference is only due to annual capacity factor. PowerGenome uses ATB data for capex, O&M, and heat rates, so different capacity factors (`HighCF` vs `AvgCF` for thermal resources or `Class1`/`Seattle` vs `Class5`/`LosAngeles` for solar PV) don't make any difference.
 
 ### ATB2024
-The table below gives names for technology families in [AEO 2024](https://atb.nrel.gov/electricity/2024/technologies). These technologies have cost scenario options of `Conservative`, `Moderate`, and `Advanced`. The capex values included are overnight capital costs and do not include any grid connection costs.
+The table below gives names for technology families in [AEO 2024](https://atb.nrel.gov/electricity/2024/technologies). These technologies have cost scenario options of `Conservative`, `Moderate`, and `Advanced`. The capex values included are overnight capital costs multiplied by the construction finance factor and do not include any grid connection costs.
 
 | Technology | Tech Details | Notes |
 |:----------:|-------------|--------|
